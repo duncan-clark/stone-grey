@@ -25,12 +25,12 @@ body {
   display: grid;
   min-height: 100vh;
   place-items: center;
-  padding: 2rem;
+  padding: clamp(1rem, 4vw, 2rem);
 }
 
 .hero {
   width: min(100%, 48rem);
-  padding: clamp(2rem, 8vw, 5rem);
+  padding: clamp(1.5rem, 7vw, 4.5rem);
   border: 1px solid var(--line);
   border-radius: 2rem;
   background: var(--panel);
@@ -47,13 +47,13 @@ body {
 }
 
 h1 {
-  max-width: 12ch;
+  max-width: 17ch;
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(3rem, 10vw, 6.5rem);
+  font-size: clamp(2.5rem, 8vw, 5.25rem);
   font-weight: 500;
   letter-spacing: -0.06em;
-  line-height: 0.9;
+  line-height: 1;
 }
 
 .lede {
@@ -62,5 +62,26 @@ h1 {
   color: var(--muted);
   font-size: clamp(1.1rem, 2.4vw, 1.35rem);
   line-height: 1.55;
+}
+
+.contact {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.contact a {
+  color: var(--ink);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
+.contact a:hover {
+  text-decoration-thickness: 0.14em;
+}
+
+.contact a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 0.25em;
 }
 
