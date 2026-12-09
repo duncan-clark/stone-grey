@@ -9,7 +9,8 @@
       content="Stone Grey is a network analysis consultancy. We use graph analytics to map relationships, identify influential actors, and uncover patterns."
     >
     <link rel="canonical" href="https://stonegreyanalytics.com/">
-    <link rel="stylesheet" href="./styles.css?v=4">
+    <link rel="stylesheet" href="./styles.css?v=5">
+    <script type="module" src="./analytics.js"></script>
   </head>
   <body>
     <main class="page">
@@ -24,18 +25,30 @@
           <div class="profile">
             <p>Led by <strong>Duncan A. Clark</strong></p>
             <div class="profile-links">
-              <a href="https://scholar.google.com/citations?hl=en&amp;user=DBB2rEAAAAAJ">
-                <img src="./assets/google-scholar.ico" width="16" height="16" alt="">
-                Google Scholar
+              <a href="https://scholar.google.com/citations?hl=en&amp;user=DBB2rEAAAAAJ" aria-label="Google Scholar">
+                <img src="./assets/google-scholar.ico" width="20" height="20" alt="">
               </a>
-              <a href="https://linkedin.com/in/duncan-clark-886652a9">
-                <img src="./assets/linkedin.ico" width="16" height="16" alt="">
-                LinkedIn
+              <a href="https://linkedin.com/in/duncan-clark-886652a9" aria-label="LinkedIn">
+                <img src="./assets/linkedin.ico" width="20" height="20" alt="">
               </a>
             </div>
           </div>
           <a href="mailto:info@stonegreyanalytics.com">info@stonegreyanalytics.com</a>
         </div>
+        <details class="analytics-settings" id="analytics-settings">
+          <summary>Privacy &amp; analytics</summary>
+          <p>
+            With your permission, Stone Grey uses Google Analytics to count visits.
+            Google Analytics uses cookies to recognize returning browsers and receives
+            information such as the page you visit.
+            <a href="https://policies.google.com/technologies/partner-sites">How Google uses this information</a>.
+          </p>
+          <p>Your choice is saved in this browser. You can change it here at any time.</p>
+          <form id="analytics-consent" hidden>
+            <button type="submit" value="allow">Allow analytics</button>
+            <button type="submit" value="decline">Decline analytics</button>
+          </form>
+        </details>
       </section>
     </main>
   </body>
