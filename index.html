@@ -9,8 +9,7 @@
       content="Stone Grey is a network analysis consultancy. We use graph analytics to map relationships, identify influential actors, and uncover patterns."
     >
     <link rel="canonical" href="https://stonegreyanalytics.com/">
-    <link rel="stylesheet" href="./styles.css?v=6">
-    <script type="module" src="./analytics.js"></script>
+    <link rel="stylesheet" href="./styles.css?v=7">
   </head>
   <body>
     <main class="page">
@@ -38,20 +37,15 @@
       </section>
     </main>
     <footer class="site-footer">
-      <details class="analytics-settings" id="analytics-settings">
-        <summary>Privacy &amp; analytics</summary>
-        <div class="analytics-options">
-          <p>
-            With your permission, Google Analytics uses cookies to count visits and
-            recognize returning browsers. You can change your choice here at any time.
-            <a href="https://policies.google.com/technologies/partner-sites">How Google uses this information</a>.
-          </p>
-          <form id="analytics-consent" hidden>
-            <button type="submit" value="allow">Allow analytics</button>
-            <button type="submit" value="decline">Decline analytics</button>
-          </form>
-        </div>
+      <details class="privacy-note">
+        <summary>Privacy</summary>
+        <p>
+          Stone Grey uses Cloudflare’s cookieless Web Analytics to count visits and
+          measure page performance.
+          <a href="https://developers.cloudflare.com/web-analytics/get-started/rum-beacon/#privacy-information">How Cloudflare handles analytics data</a>.
+        </p>
       </details>
     </footer>
+    <script type="module" src="./analytics.js?v=2"></script>
   </body>
 </html>

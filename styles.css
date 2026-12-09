@@ -138,7 +138,7 @@ h1 {
   padding-bottom: 1rem;
 }
 
-.analytics-settings {
+.privacy-note {
   padding-top: 0.5rem;
   border-top: 1px solid var(--line);
   color: var(--green);
@@ -146,40 +146,15 @@ h1 {
   line-height: 1.5;
 }
 
-.analytics-settings summary {
+.privacy-note summary {
   width: fit-content;
   cursor: pointer;
 }
 
-.analytics-options {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1rem;
-  margin-top: 0.375rem;
+.privacy-note p {
+  margin: 0.375rem 0 0;
 }
 
-.analytics-options p {
-  flex: 1 1 25rem;
-  margin: 0;
-}
-
-.analytics-settings a {
+.privacy-note a {
   color: var(--plum);
-}
-
-.analytics-options form:not([hidden]) {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.375rem;
-}
-
-.analytics-options button {
-  padding: 0.3rem 0.625rem;
-  border: 1px solid var(--green);
-  border-radius: 0.375rem;
-  background: var(--mist);
-  color: var(--plum);
-  font: inherit;
-  cursor: pointer;
 }
