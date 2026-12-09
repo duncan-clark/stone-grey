@@ -99,6 +99,16 @@ h1 {
   gap: 0.25rem 1rem;
 }
 
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.profile-links img {
+  flex: none;
+}
+
 .contact a {
   color: var(--plum);
   font-weight: 600;
