@@ -9,7 +9,7 @@
       content="Stone Grey is a network analysis consultancy. We use graph analytics to map relationships, identify influential actors, and uncover patterns."
     >
     <link rel="canonical" href="https://stonegreyanalytics.com/">
-    <link rel="stylesheet" href="./styles.css?v=5">
+    <link rel="stylesheet" href="./styles.css?v=6">
     <script type="module" src="./analytics.js"></script>
   </head>
   <body>
@@ -35,21 +35,23 @@
           </div>
           <a href="mailto:info@stonegreyanalytics.com">info@stonegreyanalytics.com</a>
         </div>
-        <details class="analytics-settings" id="analytics-settings">
-          <summary>Privacy &amp; analytics</summary>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <details class="analytics-settings" id="analytics-settings">
+        <summary>Privacy &amp; analytics</summary>
+        <div class="analytics-options">
           <p>
-            With your permission, Stone Grey uses Google Analytics to count visits.
-            Google Analytics uses cookies to recognize returning browsers and receives
-            information such as the page you visit.
+            With your permission, Google Analytics uses cookies to count visits and
+            recognize returning browsers. You can change your choice here at any time.
             <a href="https://policies.google.com/technologies/partner-sites">How Google uses this information</a>.
           </p>
-          <p>Your choice is saved in this browser. You can change it here at any time.</p>
           <form id="analytics-consent" hidden>
             <button type="submit" value="allow">Allow analytics</button>
             <button type="submit" value="decline">Decline analytics</button>
           </form>
-        </details>
-      </section>
-    </main>
+        </div>
+      </details>
+    </footer>
   </body>
 </html>
